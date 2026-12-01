@@ -1,5 +1,5 @@
 {
-  "time": 1796116261.0356092,
+  "time": 1796132387.5165591,
   "matrix": {
     "n": 4,
     "seconds": {
@@ -81,7 +81,7 @@
   },
   "autoscale_cpu_sim": {
     "seed": 1458,
-    "cold_s": 20.0,
+    "cold_s": 0.20742555500009985,
     "p95_wait_s": 131,
     "slo_violation_rate": 0.9458977407847801,
     "worker_seconds": 213.0,
@@ -89,18 +89,18 @@
     "cost": 21892.0,
     "scale_changes": 0,
     "served": 1682,
-    "time": 1796116173.413571
+    "time": 1796132387.0146148
   },
   "autoscale_queue_sim": {
     "seed": 1458,
-    "cold_s": 20.0,
-    "p95_wait_s": 12,
-    "slo_violation_rate": 0.8430439952437574,
-    "worker_seconds": 610.0,
-    "late_task_seconds": 10546.0,
-    "cost": 2719.2000000000003,
-    "scale_changes": 10,
+    "cold_s": 0.20742555500009985,
+    "p95_wait_s": 3,
+    "slo_violation_rate": 0.18192627824019025,
+    "worker_seconds": 255.0,
+    "late_task_seconds": 386.0,
+    "cost": 332.2,
+    "scale_changes": 13,
     "served": 1682,
-    "time": 1796116174.267562
+    "time": 1796132387.2721593
   }
 }

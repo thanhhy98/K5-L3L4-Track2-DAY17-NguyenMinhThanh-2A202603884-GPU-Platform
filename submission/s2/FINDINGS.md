@@ -29,11 +29,11 @@ About 6.32% of the effective W1 work is serial, so scaling rises through 4 proce
 
 ## Autoscaling policies
 
-With cold start 20 s, seed 1458:
+With the measured model cold start of 0.207 s, seed 1458:
 
 - CPU policy: p95 wait 131 s, worker-seconds 213, cost 21892.0
-- Queue policy: p95 wait 12 s, worker-seconds 610, cost 2719.2
-- Queue-policy cost is about 8.05x lower for this run.
+- Queue policy: p95 wait 3 s, worker-seconds 255, cost 332.2
+- Queue-policy cost is about 65.9x lower for this run.
 
 The CPU policy stayed on one worker because ready-worker CPU stayed low for an IO-bound queue. The queue policy saw waiting work, scaled capacity ahead, and cut p95 wait. It also paid for more workers, but that tradeoff was much cheaper than late waiting under the stated cost formula.
 
