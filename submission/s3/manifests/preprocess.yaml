@@ -1,0 +1,29 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: invoice-preprocess
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: invoice-preprocess
+  template:
+    metadata:
+      labels:
+        app: invoice-preprocess
+    spec:
+      containers:
+        - name: preprocess
+          image: example.invalid/invoice-preprocess:1.0
+          ports:
+            - containerPort: 8081
+          readinessProbe:
+            httpGet:
+              path: /ready
+              port: 8081
+            initialDelaySeconds: 2
+            periodSeconds: 5
+          resources:
+            limits:
+              cpu: "2"
+              memory: 2Gi

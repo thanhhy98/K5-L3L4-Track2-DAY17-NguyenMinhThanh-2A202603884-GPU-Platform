@@ -1,0 +1,24 @@
+{
+  "w": "w1",
+  "mode": "processes",
+  "seconds": {
+    "1": 12.48915294499966,
+    "2": 5.198382110000239,
+    "4": 2.466109115001018,
+    "8": 2.509385055000166
+  },
+  "time": 1796116193.8089225,
+  "fingerprint": {
+    "python": "3.14.4",
+    "os": "Linux 7.0.0-44-generic",
+    "machine": "x86_64",
+    "cpu_count": 4,
+    "node_hash": "3cb352ddec18",
+    "time": 1796116193.8090482,
+    "torch": "2.15.0+cpu",
+    "torch_cuda": null,
+    "torch_hip": null,
+    "cuda_available": false,
+    "mps_available": false
+  }
+}

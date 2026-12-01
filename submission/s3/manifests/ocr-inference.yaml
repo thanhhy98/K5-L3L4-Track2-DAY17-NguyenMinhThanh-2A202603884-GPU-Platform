@@ -1,0 +1,30 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: ocr-inference
+spec:
+  replicas: 4
+  selector:
+    matchLabels:
+      app: ocr-inference
+  template:
+    metadata:
+      labels:
+        app: ocr-inference
+    spec:
+      containers:
+        - name: ocr
+          image: example.invalid/invoice-ocr:1.0
+          ports:
+            - containerPort: 8080
+          readinessProbe:
+            httpGet:
+              path: /ready
+              port: 8080
+            initialDelaySeconds: 20
+            periodSeconds: 5
+          resources:
+            limits:
+              nvidia.com/gpu: 1
+              cpu: "2"
+              memory: 8Gi

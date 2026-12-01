@@ -15,5 +15,6 @@ def square(x):
 
 
 print(f"pid {os.getpid()} starting a pool")
-with ProcessPoolExecutor(2) as pool:
-    print(list(pool.map(square, range(8))))
+if __name__ == "__main__":
+    with ProcessPoolExecutor(2) as pool:
+        print(list(pool.map(square, range(8))))
